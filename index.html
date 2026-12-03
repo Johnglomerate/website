@@ -281,6 +281,9 @@
             font-weight: 800;
         }
         .about dd { margin: 14px 0 0; font-size: 17px; line-height: 1.45; }
+        .about dl div.full { grid-column: 1 / -1; }
+        .about .office dd,
+        footer .office { white-space: nowrap; }
         .contact {
             padding: 78px 5vw;
             display: grid;
@@ -303,7 +306,8 @@
             min-height: 92px;
             padding: 25px 5vw;
             display: grid;
-            grid-template-columns: 1fr 1fr auto;
+            grid-template-columns: 1fr 1fr 1fr auto;
+            column-gap: 28px;
             align-items: center;
             background: #14221d;
             color: #eef0e9;
@@ -504,6 +508,8 @@
             }
             .about dt { font-size: 10px; letter-spacing: 0.08em; }
             .about dd { margin: 0; font-size: 15px; }
+            .about .office dd,
+            footer .office { white-space: normal; }
             .contact {
                 display: block;
                 padding: 48px 18px 53px;
@@ -601,8 +607,9 @@
                 <div class="about-copy">
                     <p>Johnglomerate Limited is a company created by John Reinstra.</p>
                     <dl>
-                        <div><dt>Created by</dt><dd>John Reinstra</dd></div>
-                        <div><dt>Based at</dt><dd>430 Los Altos Ave<br>Los Altos, CA</dd></div>
+                        <div class="full"><dt>Created by</dt><dd>John Reinstra</dd></div>
+                        <div class="office"><dt>Los Altos</dt><dd>430 Los Altos Ave<br>Los Altos, CA</dd></div>
+                        <div class="office"><dt>Nevada</dt><dd>1776 Alpha-Tonkin Rd<br>Alpha, NV 89316</dd></div>
                     </dl>
                 </div>
             </section>
@@ -616,7 +623,8 @@
         </main>
         <footer>
             <span>Johnglomerate Limited</span>
-            <span>Los Altos, California</span>
+            <span class="office">430 Los Altos Ave<br>Los Altos, CA</span>
+            <span class="office">1776 Alpha-Tonkin Rd<br>Alpha, NV 89316</span>
             <a class="to-top" href="#top">Back to top ↑</a>
         </footer>
     </div>
